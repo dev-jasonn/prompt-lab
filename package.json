@@ -1,0 +1,10 @@
+{
+  "name": "prompt-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "lab": "node tools/lab.ts",
+    "test": "node --test tools/lab.test.ts"
+  }
+}

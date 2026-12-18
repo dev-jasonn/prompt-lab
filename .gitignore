@@ -1,0 +1,9 @@
+.lab.local.json
+.obsidian/workspace*
+.DS_Store
+__pycache__/
+.env
+# Graphify: commit only the readable outputs; rebuild the rest with `node tools/lab.ts graph <name>`
+projects/*/graph/*/graphify-out/*
+!projects/*/graph/*/graphify-out/GRAPH_REPORT.md
+!projects/*/graph/*/graphify-out/graph.html
